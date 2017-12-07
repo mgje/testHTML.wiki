@@ -7,6 +7,26 @@ Q: Ist github.com kostenpflichtig?
 A: Alle frei zugänglichen Dienste sind frei, für private Projekte gibt es 
 verschiedene kostenpflichtige Lizenzmodelle.
 
+Q: Wozu eigenen sich gh-Pages?
+
+A: gh-Pages sind auf Webservern von github gehostet. 
+
+pro: 
+- Schnell
+- Sicher (https)
+- per Webinterface konfigurierbar
+- Unterstützung kollaborativer Werkzeugen unter anderem Versionsverwaltung oder Wiki
+- Von Google positive bewertet
+- kostenlos
+- Eignet sich für Projektseiten, interaktive Seiten, Single Page Anwendunge
+
+cons:
+- keine geschütztenbereiche
+- keine Datenbankanbindung
+- Webstatistik nur via google 
+
+
+
 
 ## Github Pages - Projektwebseite bei github.com erstellen
 ![](../raw/master/images/githubpages.png)
