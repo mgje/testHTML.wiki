@@ -9,7 +9,7 @@ verschiedene kostenpflichtige Lizenzmodelle.
 
 
 ## Github Pages - Projektwebseite bei github.com erstellen
-![](../../raw/master/images/githubpages.png)
+![](../raw/master/images/githubpages.png)
 
 
 1. Account erstellen bei [github.com](https://gihub.com)
