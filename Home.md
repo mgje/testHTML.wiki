@@ -13,17 +13,17 @@ verschiedene kostenpflichtige Lizenzmodelle.
 
 
 1. Account erstellen bei [github.com](https://gihub.com)
-![](../../raw/master/images/account.png)
+![](../raw/master/images/account.png)
 
 1. Repository (Projektordner) erstellen
-![](../../raw/master/images/make_repository.png)
+![](../raw/master/images/make_repository.png)
 
 1. gh-pages aktivieren durch die Auswahl eines *Theme* (Settings/gh-pages/, den Knopf ```Choose a theme``` drücken )
-![](../../raw/master/images/choose_a_theme.png)
+![](../raw/master/images/choose_a_theme.png)
 
 1. Damit ist die Webseite online, mit dem Knopf ```Add a README``` können Metainformationen und Erklärungen hinzugefügt werden
-![](../../raw/master/images/firstStep.png)
+![](../raw/master/images/firstStep.png)
 
 
 1. Orderner mit Bilder hochladen (Drag & Drop)
-![](../../raw/master/images/drag_drop.png)
+![](../raw/master/images/drag_drop.png)
