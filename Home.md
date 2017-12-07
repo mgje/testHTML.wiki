@@ -21,7 +21,7 @@ pro:
 - Eignet sich für Projektseiten, interaktive Seiten, Single Page Anwendunge
 
 cons:
-- keine geschütztenbereiche
+- keine geschützten Bereiche
 - keine Datenbankanbindung
 - Webstatistik nur via google 
 
